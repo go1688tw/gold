@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>金銀帝國｜台南黃金白銀貴金屬買賣</title>
+  <meta name="description" content="台南黃金、白銀、鉑金、K金、金幣銀幣與金飾資訊。以國際盎司美元牌價、純度與商品規格整理貴金屬知識。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@500;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="回到首頁">
+      <span class="brand-mark" data-text="brand.mark">金</span>
+      <span data-text="brand.name">金銀帝國</span>
+    </a>
+    <nav class="nav-links" aria-label="主要導覽">
+      <a href="#products">商品項目</a>
+      <a href="#why">服務優勢</a>
+      <a href="#profile">關於我們</a>
+      <a href="#faq">常見問題</a>
+    </nav>
+    <a class="header-cta" data-href="social.blogUrl" href="https://fehu2178.pixnet.net/blog" target="_blank" rel="noopener">禮綸貴金屬知識部落格</a>
+  </header>
+
+  <!-- 即時牌價示意 -->
+  <div class="price-band" id="priceBand"></div>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow" data-text="hero.eyebrow">台南在地 · 專業貴金屬交易</p>
+        <h1><span data-text="hero.title">黃金白銀買賣，</span><span class="accent" data-text="hero.titleAccent">用國際盎司牌價看懂行情。</span></h1>
+        <p class="lead" data-text="hero.lead"></p>
+        <div class="cta-row">
+          <a class="btn primary" data-text="hero.ctaPrimary.text" data-href="hero.ctaPrimary.href" href="#quote">立即線上詢價</a>
+          <a class="btn ghost" data-text="hero.ctaSecondary.text" data-href="hero.ctaSecondary.href" href="#products">查看商品項目</a>
+        </div>
+        <dl class="trust-strip" id="trustStrip" aria-label="服務優勢"></dl>
+      </div>
+      <div class="hero-media" data-tilt>
+        <div class="media-fill" id="heroMedia"></div>
+        <div class="floating-badge" data-text="hero.badge">國際盎司 · 透明換算</div>
+      </div>
+    </section>
+
+    <!-- 競品內容優化 -->
+    <section class="section intro-band">
+      <div class="section-heading">
+        <p class="eyebrow" data-text="intro.eyebrow">貴金屬常識</p>
+        <h2 data-text="intro.heading"></h2>
+      </div>
+      <div class="improvement-grid" id="introGrid"></div>
+    </section>
+
+    <!-- 商品項目 -->
+    <section class="section product-section" id="products">
+      <div class="section-heading">
+        <p class="eyebrow" data-text="products.eyebrow">商品項目</p>
+        <h2 data-text="products.heading">常見貴金屬商品與規格。</h2>
+      </div>
+      <div class="product-tabs" id="productTabs"></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <!-- 常見情境 -->
+    <section class="section service-section">
+      <div class="section-heading">
+        <p class="eyebrow" data-text="scenarios.eyebrow">常見情境</p>
+        <h2 data-text="scenarios.heading"></h2>
+      </div>
+      <div class="scenario-grid" id="scenarioGrid"></div>
+    </section>
+
+    <!-- 關於負責人 -->
+    <section class="section profile-section" id="profile">
+      <div class="profile-copy">
+        <p class="eyebrow" data-text="profile.eyebrow">關於負責人</p>
+        <h2 data-text="profile.heading"></h2>
+        <div id="profileParagraphs"></div>
+        <div class="credential-panel">
+          <ul class="timeline-list" id="profileCommitments"></ul>
+        </div>
+      </div>
+      <div class="proof-media" data-tilt>
+        <div class="media-fill" id="profileMedia"></div>
+      </div>
+    </section>
+
+    <!-- 服務優勢 -->
+    <section class="section why-section" id="why">
+      <div class="section-heading">
+        <p class="eyebrow" data-text="why.eyebrow">為什麼選擇我們</p>
+        <h2 data-text="why.heading"></h2>
+      </div>
+      <div class="why-grid" id="whyGrid"></div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq-section" id="faq">
+      <div class="section-heading">
+        <p class="eyebrow">常見問題</p>
+        <h2>交易前，客戶最常問的問題。</h2>
+      </div>
+      <div class="faq-list" id="faqList"></div>
+    </section>
+
+    <!-- 延伸閱讀 -->
+    <section class="section quote-section" id="quote">
+      <div class="quote-copy">
+        <p class="eyebrow" data-text="quote.eyebrow">延伸閱讀</p>
+        <h2 data-text="quote.heading"></h2>
+        <p class="lead" data-text="quote.text"></p>
+        <div class="contact-list" id="contactList"></div>
+        <div class="social-row" id="socialRow"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <div class="brand"><span class="brand-mark" data-text="brand.mark">金</span><span data-text="brand.name">金銀帝國</span></div>
+      <p data-text="footer.about"></p>
+      <p data-text="footer.note" style="font-size:13px;opacity:.6"></p>
+    </div>
+    <div>
+      <h4>延伸閱讀</h4>
+      <div id="footerSocial"></div>
+    </div>
+    <div>
+      <h4>聯絡資訊</h4>
+      <div id="footerContact"></div>
+    </div>
+    <div class="copyright">
+      © <span data-text="brand.name">金銀帝國</span>．本頁為行銷示範，牌價以門市實際掛牌為準。｜<a href="admin.html" style="display:inline">內容後台</a>
+    </div>
+  </footer>
+
+  <div class="lightbox" data-lightbox hidden>
+    <button type="button" aria-label="關閉圖片預覽" data-close-lightbox>×</button>
+    <img alt="">
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="scripts/content.js"></script>
+  <script src="scripts/main.js"></script>
+</body>
+</html>

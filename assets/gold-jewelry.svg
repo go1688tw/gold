@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="黃金飾品">
+  <defs>
+    <linearGradient id="j" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3c8"/>
+      <stop offset=".5" stop-color="#d8b23f"/>
+      <stop offset="1" stop-color="#a9801f"/>
+    </linearGradient>
+  </defs>
+  <path d="M44 50 C 70 120, 150 120, 176 50" fill="none" stroke="url(#j)" stroke-width="9" stroke-linecap="round"/>
+  <circle cx="110" cy="118" r="15" fill="none" stroke="url(#j)" stroke-width="9"/>
+  <circle cx="70" cy="92" r="5" fill="#d8b23f"/>
+  <circle cx="150" cy="92" r="5" fill="#d8b23f"/>
+  <path d="M150 44 l6 10 -6 10 -6 -10z" fill="url(#j)"/>
+</svg>

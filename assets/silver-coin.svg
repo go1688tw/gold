@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="銀幣">
+  <defs>
+    <radialGradient id="sc" cx="40%" cy="32%" r="75%">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset=".55" stop-color="#c7ccd3"/>
+      <stop offset="1" stop-color="#9aa0a8"/>
+    </radialGradient>
+  </defs>
+  <circle cx="110" cy="85" r="62" fill="url(#sc)"/>
+  <circle cx="110" cy="85" r="62" fill="none" stroke="#7d838b" stroke-width="2"/>
+  <circle cx="110" cy="85" r="50" fill="none" stroke="#aab0b8" stroke-width="2" stroke-dasharray="3 4"/>
+  <text x="110" y="78" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="22" font-weight="900" fill="#5f656c">銀</text>
+  <text x="110" y="104" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="11" font-weight="700" fill="#5f656c">1 oz · 999</text>
+</svg>

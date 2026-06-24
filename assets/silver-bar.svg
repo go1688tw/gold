@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 170" role="img" aria-label="白銀條塊">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbfdff"/>
+      <stop offset=".5" stop-color="#c7ccd3"/>
+      <stop offset="1" stop-color="#9aa0a8"/>
+    </linearGradient>
+    <linearGradient id="st" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d7dce2"/>
+    </linearGradient>
+  </defs>
+  <polygon points="46,118 174,118 196,150 24,150" fill="url(#s)"/>
+  <polygon points="60,86 188,86 174,118 46,118" fill="url(#st)"/>
+  <text x="112" y="108" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="15" font-weight="700" fill="#6b7178">999</text>
+  <text x="112" y="140" text-anchor="middle" font-family="Noto Serif TC, serif" font-size="13" font-weight="700" fill="#646a71">FINE SILVER</text>
+</svg>
